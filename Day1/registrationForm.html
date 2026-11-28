@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to Student Registration Form</h1>
+        </header>
+        <hr><br>
+
+        <main>
+            <form>
+                <label for = "name">Full Name: </label>
+                <input type = "text" id = "name" name = "name" required minlength = "3" placeholder = "Enter full name">
+                <br><br>
+
+                <div>
+                    <label for = "age">Age: </label>
+                    <input type = "number" id = "age" name = "age" min = "17" max = "30">
+                </div>
+                <br>
+
+                <div>
+                    <label for = "email">Email: </label>
+                    <input type = "email" id = "email" name = "email" placeholder = "Enter personal email" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for = "mb">Phone: </label>
+                    <input type = "tel" id = "mb" name = "mobile" pattern = "[6-9][0-9]{9}" title = "Enter valid mobile number">
+                </div>
+                <br>
+
+                <fieldset>
+                    <legend>Gender: </legend>
+                    <br>
+                    <label for="female">Female </label>
+                    <input type = "radio" id = "female" name = "gender" value = "female">
+                    <label for="male">Male</label>
+                    <input type = "radio" id = "male" name = "gender" value = "male">
+                    <label for = "others">Others</label>
+                    <input type = "radio" id = "others" name = "gender" value = "Other">
+                    <br>
+                </fieldset>
+
+                <div>
+                    <label for = "branch">Branch: </label>
+                    <select id = "branch" name = "branch">
+                        <option value="">Select Branch</option>
+                        <option value = "CSE">CSE</option>
+                        <option value = "CS">CS</option>
+                        <option value = "AIML">AIML</option>
+                        <option value = "DS">DS</option>
+                    </select>
+                </div>
+                <br>
+
+                <div>
+                    <label for = "Skills">Skills: </label>
+                    <label for = "java">Java </label>
+                    <input type = "checkbox" id = "java" name = "Skills" value = "Java">
+                    <label for = "js">JavaScript </label>
+                    <input type = "checkbox" id = "js" name = "Skills" value = "JavaScript">
+                    <label for = "p">Python </label>
+                    <input type = "checkbox" id = "p" name = "Skills" value = "python">
+                </div>
+                <br>
+
+                <div>
+                    <label for = "about">About you: </label>
+                    <br>
+                    <textarea id = "about" name = "about" rows = "5" cols = "30" maxlength = "200"></textarea>
+                </div>
+                <br>
+
+                <input type = "checkbox" id = "terms" name = "terms" required>
+                <label for = "terms">I Accept terms and conditions</label>
+                <br><br>
+
+                <button type = "submit">Register</button>
+                <button type = "reset">Clear</button>
+            </form>
+            <br>
+        </main>
+
+        <footer><a href = "loginForm.html">Login Page</a></footer>
+    </body>
+</html>
